@@ -9,7 +9,7 @@ This repository provides an anonymized research dataset associated with the GRIK
 
 ## Update Notice
 
-This dataset is being continuously organized, reviewed, and updated. Future releases may add records, correct data-quality issues, or refine anonymization and field descriptions. Consequently, the number of students, exercises, and response records may differ between versions. Researchers should record the dataset version or download date used in their work and should not assume that a later release is identical to the data snapshot used in the original paper.
+This dataset is being continuously organized, reviewed, and updated. Future releases may add records, correct data-quality issues, or refine anonymization and field descriptions. Consequently, the number of students, exercises, and response records may differ between versions.
 
 ## Privacy
 
